@@ -1,0 +1,16 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-service
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/COMP09034-25/-config-repo-Yashwanthjamalla.git
+          default-label: main
+          timeout: 5
+          clone-on-start: true
+          force-pull: true
